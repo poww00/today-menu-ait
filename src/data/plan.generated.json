@@ -1,0 +1,8542 @@
+{
+  "source": {
+    "title": "오늘 뭐 먹지 AppInToss V1 제품·UX·추천 데이터 기획서",
+    "version": "1.0",
+    "date": "2026-08-23",
+    "foodCount": 248
+  },
+  "foods": [
+    {
+      "id": "korean-001",
+      "name": "김치볶음밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "MILD",
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "살짝~매콤",
+      "protein": [
+        "PORK",
+        "EGG"
+      ],
+      "sourceProteinLabel": "돼지/계란",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "김치볶음밥"
+      ]
+    },
+    {
+      "id": "korean-002",
+      "name": "계란볶음밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "EGG"
+      ],
+      "sourceProteinLabel": "계란",
+      "typicalPriceMin": 7000,
+      "typicalPriceMax": 10000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "계란볶음밥"
+      ]
+    },
+    {
+      "id": "korean-003",
+      "name": "새우볶음밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "새우볶음밥"
+      ]
+    },
+    {
+      "id": "korean-004",
+      "name": "햄야채볶음밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "햄야채볶음밥"
+      ]
+    },
+    {
+      "id": "korean-005",
+      "name": "비빔밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "VEG",
+        "EGG"
+      ],
+      "sourceProteinLabel": "채소/계란",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "비빔밥"
+      ]
+    },
+    {
+      "id": "korean-006",
+      "name": "돌솥비빔밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "VEG",
+        "EGG"
+      ],
+      "sourceProteinLabel": "채소/계란",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "돌솥비빔밥"
+      ]
+    },
+    {
+      "id": "korean-007",
+      "name": "제육덮밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "제육덮밥"
+      ]
+    },
+    {
+      "id": "korean-008",
+      "name": "불고기덮밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "불고기덮밥"
+      ]
+    },
+    {
+      "id": "korean-009",
+      "name": "오징어덮밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "오징어덮밥"
+      ]
+    },
+    {
+      "id": "korean-010",
+      "name": "낙지덮밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "짭짤·진한",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "낙지덮밥"
+      ]
+    },
+    {
+      "id": "korean-011",
+      "name": "닭갈비덮밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "닭갈비덮밥"
+      ]
+    },
+    {
+      "id": "korean-012",
+      "name": "참치마요덮밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소"
+      ],
+      "sourceTasteLabel": "고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 7000,
+      "typicalPriceMax": 10000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "참치마요덮밥"
+      ]
+    },
+    {
+      "id": "korean-013",
+      "name": "치킨마요덮밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "달콤짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "치킨마요덮밥"
+      ]
+    },
+    {
+      "id": "korean-014",
+      "name": "스팸마요덮밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "스팸마요덮밥"
+      ]
+    },
+    {
+      "id": "korean-015",
+      "name": "장조림버터밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF",
+        "EGG"
+      ],
+      "sourceProteinLabel": "소/계란",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "장조림버터밥"
+      ]
+    },
+    {
+      "id": "korean-016",
+      "name": "꼬막비빔밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "꼬막비빔밥"
+      ]
+    },
+    {
+      "id": "korean-017",
+      "name": "회덮밥",
+      "cuisine": "KOREAN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "새콤",
+        "담백"
+      ],
+      "sourceTasteLabel": "새콤·담백",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "회덮밥"
+      ]
+    },
+    {
+      "id": "korean-018",
+      "name": "잔치국수",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백"
+      ],
+      "sourceTasteLabel": "담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 6000,
+      "typicalPriceMax": 9000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "잔치국수"
+      ]
+    },
+    {
+      "id": "korean-019",
+      "name": "비빔국수",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "새콤",
+        "달콤"
+      ],
+      "sourceTasteLabel": "새콤·달콤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 7000,
+      "typicalPriceMax": 10000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "비빔국수"
+      ]
+    },
+    {
+      "id": "korean-020",
+      "name": "열무국수",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "새콤",
+        "담백"
+      ],
+      "sourceTasteLabel": "새콤·담백",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 7000,
+      "typicalPriceMax": 10000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "열무국수"
+      ]
+    },
+    {
+      "id": "korean-021",
+      "name": "칼국수",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "칼국수"
+      ]
+    },
+    {
+      "id": "korean-022",
+      "name": "바지락칼국수",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "시원"
+      ],
+      "sourceTasteLabel": "담백·시원",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "바지락칼국수"
+      ]
+    },
+    {
+      "id": "korean-023",
+      "name": "들깨칼국수",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "들깨칼국수"
+      ]
+    },
+    {
+      "id": "korean-024",
+      "name": "닭칼국수",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "진한"
+      ],
+      "sourceTasteLabel": "담백·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "닭칼국수"
+      ]
+    },
+    {
+      "id": "korean-025",
+      "name": "물냉면",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "새콤",
+        "담백"
+      ],
+      "sourceTasteLabel": "새콤·담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "물냉면"
+      ]
+    },
+    {
+      "id": "korean-026",
+      "name": "비빔냉면",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "새콤",
+        "달콤"
+      ],
+      "sourceTasteLabel": "새콤·달콤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "비빔냉면"
+      ]
+    },
+    {
+      "id": "korean-027",
+      "name": "회냉면",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "새콤",
+        "달콤"
+      ],
+      "sourceTasteLabel": "새콤·달콤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "회냉면"
+      ]
+    },
+    {
+      "id": "korean-028",
+      "name": "막국수",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "새콤",
+        "담백"
+      ],
+      "sourceTasteLabel": "새콤·담백",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "막국수"
+      ]
+    },
+    {
+      "id": "korean-029",
+      "name": "비빔막국수",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "새콤",
+        "달콤"
+      ],
+      "sourceTasteLabel": "새콤·달콤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "비빔막국수"
+      ]
+    },
+    {
+      "id": "korean-030",
+      "name": "콩국수",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "담백"
+      ],
+      "sourceTasteLabel": "고소·담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "콩국수"
+      ]
+    },
+    {
+      "id": "korean-031",
+      "name": "수제비",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "수제비"
+      ]
+    },
+    {
+      "id": "korean-032",
+      "name": "칼제비",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "칼제비"
+      ]
+    },
+    {
+      "id": "korean-033",
+      "name": "송주불냉면 계열",
+      "cuisine": "KOREAN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인/극매운",
+      "taste": [
+        "새콤",
+        "강한 매운맛"
+      ],
+      "sourceTasteLabel": "새콤·강한 매운맛",
+      "spiceLevels": [
+        "DEATH"
+      ],
+      "sourceSpiceLabel": "죽음",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "SPECIALTY",
+      "searchKeywords": [
+        "송주불냉면",
+        "불냉면",
+        "매운 냉면"
+      ]
+    },
+    {
+      "id": "korean-034",
+      "name": "김치찌개",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "짭짤·진한",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "김치찌개"
+      ]
+    },
+    {
+      "id": "korean-035",
+      "name": "돼지고기김치찌개",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "짭짤·진한",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "돼지고기김치찌개"
+      ]
+    },
+    {
+      "id": "korean-036",
+      "name": "참치김치찌개",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "짭짤·진한",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "참치김치찌개"
+      ]
+    },
+    {
+      "id": "korean-037",
+      "name": "된장찌개",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "구수",
+        "담백"
+      ],
+      "sourceTasteLabel": "구수·담백",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "된장찌개"
+      ]
+    },
+    {
+      "id": "korean-038",
+      "name": "차돌된장찌개",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "구수",
+        "진한"
+      ],
+      "sourceTasteLabel": "구수·진한",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "차돌된장찌개"
+      ]
+    },
+    {
+      "id": "korean-039",
+      "name": "순두부찌개",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "EGG",
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "계란/해산물",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "순두부찌개"
+      ]
+    },
+    {
+      "id": "korean-040",
+      "name": "해물순두부",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "시원"
+      ],
+      "sourceTasteLabel": "고소·시원",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "해물순두부"
+      ]
+    },
+    {
+      "id": "korean-041",
+      "name": "부대찌개",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "짭짤·진한",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "부대찌개"
+      ]
+    },
+    {
+      "id": "korean-042",
+      "name": "청국장",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "구수",
+        "진한"
+      ],
+      "sourceTasteLabel": "구수·진한",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "청국장"
+      ]
+    },
+    {
+      "id": "korean-043",
+      "name": "동태찌개",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "시원",
+        "진한"
+      ],
+      "sourceTasteLabel": "시원·진한",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "동태찌개"
+      ]
+    },
+    {
+      "id": "korean-044",
+      "name": "고추장찌개",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "진한"
+      ],
+      "sourceTasteLabel": "진한",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "고추장찌개"
+      ]
+    },
+    {
+      "id": "korean-045",
+      "name": "돼지국밥",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "진한",
+        "구수"
+      ],
+      "sourceTasteLabel": "진한·구수",
+      "spiceLevels": [
+        "NONE",
+        "MILD"
+      ],
+      "sourceSpiceLabel": "안 매움~살짝",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "돼지국밥"
+      ]
+    },
+    {
+      "id": "korean-046",
+      "name": "순대국밥",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "진한",
+        "구수"
+      ],
+      "sourceTasteLabel": "진한·구수",
+      "spiceLevels": [
+        "NONE",
+        "MILD"
+      ],
+      "sourceSpiceLabel": "안 매움~살짝",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "순대국밥"
+      ]
+    },
+    {
+      "id": "korean-047",
+      "name": "소머리국밥",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "진한",
+        "담백"
+      ],
+      "sourceTasteLabel": "진한·담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "소머리국밥"
+      ]
+    },
+    {
+      "id": "korean-048",
+      "name": "콩나물국밥",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "시원",
+        "담백"
+      ],
+      "sourceTasteLabel": "시원·담백",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 10000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "콩나물국밥"
+      ]
+    },
+    {
+      "id": "korean-049",
+      "name": "설렁탕",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "진한"
+      ],
+      "sourceTasteLabel": "담백·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "설렁탕"
+      ]
+    },
+    {
+      "id": "korean-050",
+      "name": "곰탕",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "진한"
+      ],
+      "sourceTasteLabel": "담백·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "곰탕"
+      ]
+    },
+    {
+      "id": "korean-051",
+      "name": "갈비탕",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "진한"
+      ],
+      "sourceTasteLabel": "담백·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "갈비탕"
+      ]
+    },
+    {
+      "id": "korean-052",
+      "name": "육개장",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "진한"
+      ],
+      "sourceTasteLabel": "진한",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "육개장"
+      ]
+    },
+    {
+      "id": "korean-053",
+      "name": "닭곰탕",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "진한"
+      ],
+      "sourceTasteLabel": "담백·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "닭곰탕"
+      ]
+    },
+    {
+      "id": "korean-054",
+      "name": "삼계탕",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "진한"
+      ],
+      "sourceTasteLabel": "담백·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 15000,
+      "typicalPriceMax": 22000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "삼계탕"
+      ]
+    },
+    {
+      "id": "korean-055",
+      "name": "감자탕",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "진한",
+        "구수"
+      ],
+      "sourceTasteLabel": "진한·구수",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "감자탕"
+      ]
+    },
+    {
+      "id": "korean-056",
+      "name": "뼈해장국",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "진한",
+        "구수"
+      ],
+      "sourceTasteLabel": "진한·구수",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "뼈해장국"
+      ]
+    },
+    {
+      "id": "korean-057",
+      "name": "선지해장국",
+      "cuisine": "KOREAN",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "진한"
+      ],
+      "sourceTasteLabel": "진한",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "선지해장국"
+      ]
+    },
+    {
+      "id": "korean-058",
+      "name": "제육볶음",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "제육볶음"
+      ]
+    },
+    {
+      "id": "korean-059",
+      "name": "돼지불백",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "돼지불백"
+      ]
+    },
+    {
+      "id": "korean-060",
+      "name": "소불고기",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "소불고기"
+      ]
+    },
+    {
+      "id": "korean-061",
+      "name": "오삼불고기",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "PORK",
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "돼지/해산물",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "오삼불고기"
+      ]
+    },
+    {
+      "id": "korean-062",
+      "name": "닭갈비",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "닭갈비"
+      ]
+    },
+    {
+      "id": "korean-063",
+      "name": "간장닭갈비",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "간장닭갈비"
+      ]
+    },
+    {
+      "id": "korean-064",
+      "name": "보쌈",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 13000,
+      "typicalPriceMax": 22000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "보쌈"
+      ]
+    },
+    {
+      "id": "korean-065",
+      "name": "족발",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 13000,
+      "typicalPriceMax": 22000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "족발"
+      ]
+    },
+    {
+      "id": "korean-066",
+      "name": "불족발",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인/극매운",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "VERY_SPICY",
+        "DEATH"
+      ],
+      "sourceSpiceLabel": "얼큰~죽음",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 14000,
+      "typicalPriceMax": 23000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "불족발",
+        "매운 족발"
+      ]
+    },
+    {
+      "id": "korean-067",
+      "name": "닭발",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드/극매운",
+      "taste": [
+        "짭짤"
+      ],
+      "sourceTasteLabel": "짭짤",
+      "spiceLevels": [
+        "VERY_SPICY",
+        "DEATH"
+      ],
+      "sourceSpiceLabel": "얼큰~죽음",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "매운 닭발",
+        "불닭발",
+        "무뼈닭발"
+      ]
+    },
+    {
+      "id": "korean-068",
+      "name": "주꾸미볶음",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인/극매운",
+      "taste": [
+        "짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "짭짤·진한",
+      "spiceLevels": [
+        "VERY_SPICY",
+        "DEATH"
+      ],
+      "sourceSpiceLabel": "얼큰~죽음",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "매운 쭈꾸미",
+        "불쭈꾸미",
+        "주꾸미볶음"
+      ]
+    },
+    {
+      "id": "korean-069",
+      "name": "매운갈비찜",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인/극매운",
+      "taste": [
+        "진한",
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "진한·달콤짭짤",
+      "spiceLevels": [
+        "VERY_SPICY",
+        "DEATH"
+      ],
+      "sourceSpiceLabel": "얼큰~죽음",
+      "protein": [
+        "BEEF",
+        "PORK"
+      ],
+      "sourceProteinLabel": "소/돼지",
+      "typicalPriceMin": 15000,
+      "typicalPriceMax": 25000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "매운갈비찜",
+        "극매운 갈비찜"
+      ]
+    },
+    {
+      "id": "korean-070",
+      "name": "경양식 돈가스",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "달콤짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "경양식 돈가스"
+      ]
+    },
+    {
+      "id": "korean-071",
+      "name": "왕돈가스",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "달콤짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "왕돈가스"
+      ]
+    },
+    {
+      "id": "korean-072",
+      "name": "치즈 경양식 돈가스",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "치즈 경양식 돈가스"
+      ]
+    },
+    {
+      "id": "korean-073",
+      "name": "매운 경양식 돈가스",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "짭짤·진한",
+      "spiceLevels": [
+        "SPICY",
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "매콤~얼큰",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "매운 경양식 돈가스"
+      ]
+    },
+    {
+      "id": "korean-074",
+      "name": "디진다 돈가스 계열",
+      "cuisine": "KOREAN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인/극매운",
+      "taste": [
+        "강한 매운맛"
+      ],
+      "sourceTasteLabel": "강한 매운맛",
+      "spiceLevels": [
+        "DEATH"
+      ],
+      "sourceSpiceLabel": "죽음",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "SPECIALTY",
+      "searchKeywords": [
+        "디진다 돈까스",
+        "매운 돈까스",
+        "극매운 돈까스"
+      ]
+    },
+    {
+      "id": "korean-075",
+      "name": "분식집 떡볶이",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "MILD",
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "살짝~매콤",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 4000,
+      "typicalPriceMax": 7000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "분식집 떡볶이"
+      ]
+    },
+    {
+      "id": "korean-076",
+      "name": "매운 떡볶이",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 10000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "매운 떡볶이"
+      ]
+    },
+    {
+      "id": "korean-077",
+      "name": "엽떡 계열 극매운 떡볶이",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인/극매운",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "DEATH"
+      ],
+      "sourceSpiceLabel": "죽음",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 20000,
+      "satiety": null,
+      "searchMode": "SPECIALTY",
+      "searchKeywords": [
+        "엽떡",
+        "동대문엽기떡볶이",
+        "극매운 떡볶이"
+      ]
+    },
+    {
+      "id": "korean-078",
+      "name": "즉석떡볶이",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "즉석떡볶이"
+      ]
+    },
+    {
+      "id": "korean-079",
+      "name": "로제떡볶이",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "크리미",
+        "달콤"
+      ],
+      "sourceTasteLabel": "크리미·달콤",
+      "spiceLevels": [
+        "MILD",
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "살짝~매콤",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 7000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "로제떡볶이"
+      ]
+    },
+    {
+      "id": "korean-080",
+      "name": "라볶이",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 6000,
+      "typicalPriceMax": 9000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "라볶이"
+      ]
+    },
+    {
+      "id": "korean-081",
+      "name": "김밥",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 3000,
+      "typicalPriceMax": 5000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "김밥"
+      ]
+    },
+    {
+      "id": "korean-082",
+      "name": "참치김밥",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "고소"
+      ],
+      "sourceTasteLabel": "고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 4000,
+      "typicalPriceMax": 6000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "참치김밥"
+      ]
+    },
+    {
+      "id": "korean-083",
+      "name": "치즈김밥",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "고소"
+      ],
+      "sourceTasteLabel": "고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "DAIRY"
+      ],
+      "sourceProteinLabel": "유제품",
+      "typicalPriceMin": 4000,
+      "typicalPriceMax": 6000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "치즈김밥"
+      ]
+    },
+    {
+      "id": "korean-084",
+      "name": "돈가스김밥",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 7000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "돈가스김밥"
+      ]
+    },
+    {
+      "id": "korean-085",
+      "name": "순대",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 4000,
+      "typicalPriceMax": 7000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "순대"
+      ]
+    },
+    {
+      "id": "korean-086",
+      "name": "어묵",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "담백",
+        "짭짤"
+      ],
+      "sourceTasteLabel": "담백·짭짤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 3000,
+      "typicalPriceMax": 6000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "어묵"
+      ]
+    },
+    {
+      "id": "korean-087",
+      "name": "쫄면",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "새콤",
+        "달콤"
+      ],
+      "sourceTasteLabel": "새콤·달콤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 6000,
+      "typicalPriceMax": 9000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "쫄면"
+      ]
+    },
+    {
+      "id": "korean-088",
+      "name": "군만두",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "고소"
+      ],
+      "sourceTasteLabel": "고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 4000,
+      "typicalPriceMax": 7000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "군만두"
+      ]
+    },
+    {
+      "id": "korean-089",
+      "name": "비빔만두",
+      "cuisine": "KOREAN",
+      "category": "분식",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "새콤",
+        "달콤"
+      ],
+      "sourceTasteLabel": "새콤·달콤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 6000,
+      "typicalPriceMax": 9000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "비빔만두"
+      ]
+    },
+    {
+      "id": "chinese-001",
+      "name": "짜장면",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "달콤짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 7000,
+      "typicalPriceMax": 10000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "짜장면"
+      ]
+    },
+    {
+      "id": "chinese-002",
+      "name": "간짜장",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "간짜장"
+      ]
+    },
+    {
+      "id": "chinese-003",
+      "name": "유니짜장",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "달콤짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "유니짜장"
+      ]
+    },
+    {
+      "id": "chinese-004",
+      "name": "삼선짜장",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "삼선짜장"
+      ]
+    },
+    {
+      "id": "chinese-005",
+      "name": "쟁반짜장",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "달콤짭짤·진한",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "PORK",
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "돼지/해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "쟁반짜장"
+      ]
+    },
+    {
+      "id": "chinese-006",
+      "name": "짬뽕",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "시원",
+        "진한"
+      ],
+      "sourceTasteLabel": "시원·진한",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "짬뽕"
+      ]
+    },
+    {
+      "id": "chinese-007",
+      "name": "고기짬뽕",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "진한"
+      ],
+      "sourceTasteLabel": "진한",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "고기짬뽕"
+      ]
+    },
+    {
+      "id": "chinese-008",
+      "name": "삼선짬뽕",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "시원",
+        "진한"
+      ],
+      "sourceTasteLabel": "시원·진한",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "삼선짬뽕"
+      ]
+    },
+    {
+      "id": "chinese-009",
+      "name": "백짬뽕",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "시원"
+      ],
+      "sourceTasteLabel": "담백·시원",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "백짬뽕"
+      ]
+    },
+    {
+      "id": "chinese-010",
+      "name": "볶음짬뽕",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "짭짤·진한",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "볶음짬뽕"
+      ]
+    },
+    {
+      "id": "chinese-011",
+      "name": "불짬뽕",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인/극매운",
+      "taste": [
+        "진한"
+      ],
+      "sourceTasteLabel": "진한",
+      "spiceLevels": [
+        "DEATH"
+      ],
+      "sourceSpiceLabel": "죽음",
+      "protein": [
+        "SEAFOOD",
+        "PORK"
+      ],
+      "sourceProteinLabel": "해산물/돼지",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "불짬뽕",
+        "매운 짬뽕",
+        "극매운 짬뽕"
+      ]
+    },
+    {
+      "id": "chinese-012",
+      "name": "우육면",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "진한",
+        "향신료"
+      ],
+      "sourceTasteLabel": "진한·향신료",
+      "spiceLevels": [
+        "MILD",
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "살짝~매콤",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "우육면"
+      ]
+    },
+    {
+      "id": "chinese-013",
+      "name": "탄탄면",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "탄탄면"
+      ]
+    },
+    {
+      "id": "chinese-014",
+      "name": "마라면",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인/극매운",
+      "taste": [
+        "향신료",
+        "진한"
+      ],
+      "sourceTasteLabel": "향신료·진한",
+      "spiceLevels": [
+        "VERY_SPICY",
+        "DEATH"
+      ],
+      "sourceSpiceLabel": "얼큰~죽음",
+      "protein": [
+        "BEEF",
+        "PORK"
+      ],
+      "sourceProteinLabel": "소/돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "마라면"
+      ]
+    },
+    {
+      "id": "chinese-015",
+      "name": "중국식 냉면",
+      "cuisine": "CHINESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "새콤",
+        "담백"
+      ],
+      "sourceTasteLabel": "새콤·담백",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "중국식 냉면"
+      ]
+    },
+    {
+      "id": "chinese-016",
+      "name": "볶음밥",
+      "cuisine": "CHINESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "EGG"
+      ],
+      "sourceProteinLabel": "계란",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "볶음밥"
+      ]
+    },
+    {
+      "id": "chinese-017",
+      "name": "새우볶음밥",
+      "cuisine": "CHINESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "새우볶음밥"
+      ]
+    },
+    {
+      "id": "chinese-018",
+      "name": "게살볶음밥",
+      "cuisine": "CHINESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "게살볶음밥"
+      ]
+    },
+    {
+      "id": "chinese-019",
+      "name": "잡채밥",
+      "cuisine": "CHINESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "짭짤·진한",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "잡채밥"
+      ]
+    },
+    {
+      "id": "chinese-020",
+      "name": "마파두부밥",
+      "cuisine": "CHINESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "마파두부밥"
+      ]
+    },
+    {
+      "id": "chinese-021",
+      "name": "유산슬밥",
+      "cuisine": "CHINESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD",
+        "PORK"
+      ],
+      "sourceProteinLabel": "해산물/돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "유산슬밥"
+      ]
+    },
+    {
+      "id": "chinese-022",
+      "name": "고추잡채밥",
+      "cuisine": "CHINESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "짭짤·진한",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "고추잡채밥"
+      ]
+    },
+    {
+      "id": "chinese-023",
+      "name": "짬뽕밥",
+      "cuisine": "CHINESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "시원",
+        "진한"
+      ],
+      "sourceTasteLabel": "시원·진한",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "짬뽕밥"
+      ]
+    },
+    {
+      "id": "chinese-024",
+      "name": "마라탕",
+      "cuisine": "CHINESE",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인/극매운",
+      "taste": [
+        "향신료",
+        "진한"
+      ],
+      "sourceTasteLabel": "향신료·진한",
+      "spiceLevels": [
+        "SPICY",
+        "VERY_SPICY",
+        "DEATH"
+      ],
+      "sourceSpiceLabel": "매콤~죽음",
+      "protein": [
+        "BEEF",
+        "PORK",
+        "VEG"
+      ],
+      "sourceProteinLabel": "소/돼지/채소",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "마라탕",
+        "매운 마라탕",
+        "마라탕 매운맛"
+      ]
+    },
+    {
+      "id": "chinese-025",
+      "name": "산라탕",
+      "cuisine": "CHINESE",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "새콤",
+        "진한"
+      ],
+      "sourceTasteLabel": "새콤·진한",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "PORK",
+        "TOFU"
+      ],
+      "sourceProteinLabel": "돼지/두부",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "산라탕"
+      ]
+    },
+    {
+      "id": "chinese-026",
+      "name": "탕수육",
+      "cuisine": "CHINESE",
+      "category": "요리",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "달콤새콤",
+        "고소"
+      ],
+      "sourceTasteLabel": "달콤새콤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "탕수육"
+      ]
+    },
+    {
+      "id": "chinese-027",
+      "name": "꿔바로우",
+      "cuisine": "CHINESE",
+      "category": "요리",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "달콤새콤",
+        "고소"
+      ],
+      "sourceTasteLabel": "달콤새콤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "꿔바로우"
+      ]
+    },
+    {
+      "id": "chinese-028",
+      "name": "깐풍기",
+      "cuisine": "CHINESE",
+      "category": "요리",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "깐풍기"
+      ]
+    },
+    {
+      "id": "chinese-029",
+      "name": "유린기",
+      "cuisine": "CHINESE",
+      "category": "요리",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "새콤",
+        "고소"
+      ],
+      "sourceTasteLabel": "새콤·고소",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "유린기"
+      ]
+    },
+    {
+      "id": "chinese-030",
+      "name": "라조기",
+      "cuisine": "CHINESE",
+      "category": "요리",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "짭짤·진한",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "라조기"
+      ]
+    },
+    {
+      "id": "chinese-031",
+      "name": "깐쇼새우",
+      "cuisine": "CHINESE",
+      "category": "요리",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "달콤새콤"
+      ],
+      "sourceTasteLabel": "달콤새콤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 20000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "깐쇼새우"
+      ]
+    },
+    {
+      "id": "chinese-032",
+      "name": "크림새우",
+      "cuisine": "CHINESE",
+      "category": "요리",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "크리미",
+        "달콤"
+      ],
+      "sourceTasteLabel": "크리미·달콤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 20000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "크림새우"
+      ]
+    },
+    {
+      "id": "chinese-033",
+      "name": "칠리새우",
+      "cuisine": "CHINESE",
+      "category": "요리",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "달콤새콤"
+      ],
+      "sourceTasteLabel": "달콤새콤",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 20000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "칠리새우"
+      ]
+    },
+    {
+      "id": "chinese-034",
+      "name": "고추잡채",
+      "cuisine": "CHINESE",
+      "category": "요리",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "짭짤·진한",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 20000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "고추잡채"
+      ]
+    },
+    {
+      "id": "chinese-035",
+      "name": "동파육",
+      "cuisine": "CHINESE",
+      "category": "요리",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "달콤짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "달콤짭짤·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 15000,
+      "typicalPriceMax": 25000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "동파육"
+      ]
+    },
+    {
+      "id": "chinese-036",
+      "name": "군만두",
+      "cuisine": "CHINESE",
+      "category": "가볍게",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "고소"
+      ],
+      "sourceTasteLabel": "고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 7000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "군만두"
+      ]
+    },
+    {
+      "id": "chinese-037",
+      "name": "물만두",
+      "cuisine": "CHINESE",
+      "category": "가볍게",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "담백"
+      ],
+      "sourceTasteLabel": "담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 7000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "물만두"
+      ]
+    },
+    {
+      "id": "chinese-038",
+      "name": "샤오롱바오",
+      "cuisine": "CHINESE",
+      "category": "가볍게",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 7000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "샤오롱바오"
+      ]
+    },
+    {
+      "id": "chinese-039",
+      "name": "춘권",
+      "cuisine": "CHINESE",
+      "category": "가볍게",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "고소"
+      ],
+      "sourceTasteLabel": "고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "채소",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 8000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "춘권"
+      ]
+    },
+    {
+      "id": "japanese-001",
+      "name": "규동",
+      "cuisine": "JAPANESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "규동"
+      ]
+    },
+    {
+      "id": "japanese-002",
+      "name": "가츠동",
+      "cuisine": "JAPANESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "달콤짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "가츠동"
+      ]
+    },
+    {
+      "id": "japanese-003",
+      "name": "오야코동",
+      "cuisine": "JAPANESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "담백"
+      ],
+      "sourceTasteLabel": "달콤짭짤·담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN",
+        "EGG"
+      ],
+      "sourceProteinLabel": "닭/계란",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "오야코동"
+      ]
+    },
+    {
+      "id": "japanese-004",
+      "name": "부타동",
+      "cuisine": "JAPANESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "부타동"
+      ]
+    },
+    {
+      "id": "japanese-005",
+      "name": "텐동",
+      "cuisine": "JAPANESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "짭짤"
+      ],
+      "sourceTasteLabel": "고소·짭짤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD",
+        "VEG"
+      ],
+      "sourceProteinLabel": "해산물/채소",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "텐동"
+      ]
+    },
+    {
+      "id": "japanese-006",
+      "name": "사케동",
+      "cuisine": "JAPANESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "사케동"
+      ]
+    },
+    {
+      "id": "japanese-007",
+      "name": "연어장덮밥",
+      "cuisine": "JAPANESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "연어장덮밥"
+      ]
+    },
+    {
+      "id": "japanese-008",
+      "name": "장어덮밥",
+      "cuisine": "JAPANESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "달콤짭짤·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 18000,
+      "typicalPriceMax": 30000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "장어덮밥"
+      ]
+    },
+    {
+      "id": "japanese-009",
+      "name": "일본식 카레",
+      "cuisine": "JAPANESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "MEAT_ANY",
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기/채소",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "일본식 카레"
+      ]
+    },
+    {
+      "id": "japanese-010",
+      "name": "돈카츠 카레",
+      "cuisine": "JAPANESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "돈카츠 카레"
+      ]
+    },
+    {
+      "id": "japanese-011",
+      "name": "치킨카레",
+      "cuisine": "JAPANESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "치킨카레"
+      ]
+    },
+    {
+      "id": "japanese-012",
+      "name": "오므라이스",
+      "cuisine": "JAPANESE",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤",
+        "고소"
+      ],
+      "sourceTasteLabel": "달콤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "EGG"
+      ],
+      "sourceProteinLabel": "계란",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "오므라이스"
+      ]
+    },
+    {
+      "id": "japanese-013",
+      "name": "돈코츠 라멘",
+      "cuisine": "JAPANESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "진한",
+        "고소"
+      ],
+      "sourceTasteLabel": "진한·고소",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "돈코츠 라멘"
+      ]
+    },
+    {
+      "id": "japanese-014",
+      "name": "미소 라멘",
+      "cuisine": "JAPANESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "진한",
+        "구수"
+      ],
+      "sourceTasteLabel": "진한·구수",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "미소 라멘"
+      ]
+    },
+    {
+      "id": "japanese-015",
+      "name": "쇼유 라멘",
+      "cuisine": "JAPANESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "담백"
+      ],
+      "sourceTasteLabel": "짭짤·담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "쇼유 라멘"
+      ]
+    },
+    {
+      "id": "japanese-016",
+      "name": "시오 라멘",
+      "cuisine": "JAPANESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "짭짤"
+      ],
+      "sourceTasteLabel": "담백·짭짤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "시오 라멘"
+      ]
+    },
+    {
+      "id": "japanese-017",
+      "name": "매운 라멘",
+      "cuisine": "JAPANESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "진한"
+      ],
+      "sourceTasteLabel": "진한",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "매운 라멘"
+      ]
+    },
+    {
+      "id": "japanese-018",
+      "name": "극매운 라멘",
+      "cuisine": "JAPANESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인/극매운",
+      "taste": [
+        "진한",
+        "강한 매운맛"
+      ],
+      "sourceTasteLabel": "진한·강한 매운맛",
+      "spiceLevels": [
+        "DEATH"
+      ],
+      "sourceSpiceLabel": "죽음",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "매운 라멘",
+        "극매운 라멘",
+        "불라멘"
+      ]
+    },
+    {
+      "id": "japanese-019",
+      "name": "탄탄멘",
+      "cuisine": "JAPANESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "탄탄멘"
+      ]
+    },
+    {
+      "id": "japanese-020",
+      "name": "우동",
+      "cuisine": "JAPANESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "짭짤"
+      ],
+      "sourceTasteLabel": "담백·짭짤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "우동"
+      ]
+    },
+    {
+      "id": "japanese-021",
+      "name": "카레우동",
+      "cuisine": "JAPANESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "MEAT_ANY",
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기/채소",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "카레우동"
+      ]
+    },
+    {
+      "id": "japanese-022",
+      "name": "냉우동",
+      "cuisine": "JAPANESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "시원"
+      ],
+      "sourceTasteLabel": "담백·시원",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "냉우동"
+      ]
+    },
+    {
+      "id": "japanese-023",
+      "name": "냉소바",
+      "cuisine": "JAPANESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "짭짤"
+      ],
+      "sourceTasteLabel": "담백·짭짤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "냉소바"
+      ]
+    },
+    {
+      "id": "japanese-024",
+      "name": "자루소바",
+      "cuisine": "JAPANESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "짭짤"
+      ],
+      "sourceTasteLabel": "담백·짭짤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "자루소바"
+      ]
+    },
+    {
+      "id": "japanese-025",
+      "name": "야키소바",
+      "cuisine": "JAPANESE",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "야키소바"
+      ]
+    },
+    {
+      "id": "japanese-026",
+      "name": "등심 돈카츠",
+      "cuisine": "JAPANESE",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "담백"
+      ],
+      "sourceTasteLabel": "고소·담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "등심 돈카츠"
+      ]
+    },
+    {
+      "id": "japanese-027",
+      "name": "안심 돈카츠",
+      "cuisine": "JAPANESE",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "담백"
+      ],
+      "sourceTasteLabel": "고소·담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "안심 돈카츠"
+      ]
+    },
+    {
+      "id": "japanese-028",
+      "name": "치즈 돈카츠",
+      "cuisine": "JAPANESE",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 17000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "치즈 돈카츠"
+      ]
+    },
+    {
+      "id": "japanese-029",
+      "name": "히레카츠",
+      "cuisine": "JAPANESE",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "담백"
+      ],
+      "sourceTasteLabel": "고소·담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 17000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "히레카츠"
+      ]
+    },
+    {
+      "id": "japanese-030",
+      "name": "로스카츠",
+      "cuisine": "JAPANESE",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 17000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "로스카츠"
+      ]
+    },
+    {
+      "id": "japanese-031",
+      "name": "규카츠",
+      "cuisine": "JAPANESE",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 14000,
+      "typicalPriceMax": 20000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "규카츠"
+      ]
+    },
+    {
+      "id": "japanese-032",
+      "name": "치킨카츠",
+      "cuisine": "JAPANESE",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "담백"
+      ],
+      "sourceTasteLabel": "고소·담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "치킨카츠"
+      ]
+    },
+    {
+      "id": "japanese-033",
+      "name": "가라아게 정식",
+      "cuisine": "JAPANESE",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "가라아게 정식"
+      ]
+    },
+    {
+      "id": "japanese-034",
+      "name": "쇼가야키",
+      "cuisine": "JAPANESE",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "쇼가야키"
+      ]
+    },
+    {
+      "id": "japanese-035",
+      "name": "모둠초밥",
+      "cuisine": "JAPANESE",
+      "category": "초밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "새콤"
+      ],
+      "sourceTasteLabel": "담백·새콤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 20000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "모둠초밥"
+      ]
+    },
+    {
+      "id": "japanese-036",
+      "name": "연어초밥",
+      "cuisine": "JAPANESE",
+      "category": "초밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 20000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "연어초밥"
+      ]
+    },
+    {
+      "id": "japanese-037",
+      "name": "광어초밥",
+      "cuisine": "JAPANESE",
+      "category": "초밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백"
+      ],
+      "sourceTasteLabel": "담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 20000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "광어초밥"
+      ]
+    },
+    {
+      "id": "japanese-038",
+      "name": "새우초밥",
+      "cuisine": "JAPANESE",
+      "category": "초밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "달콤"
+      ],
+      "sourceTasteLabel": "담백·달콤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "새우초밥"
+      ]
+    },
+    {
+      "id": "japanese-039",
+      "name": "참치초밥",
+      "cuisine": "JAPANESE",
+      "category": "초밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "진한"
+      ],
+      "sourceTasteLabel": "담백·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 13000,
+      "typicalPriceMax": 22000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "참치초밥"
+      ]
+    },
+    {
+      "id": "japanese-040",
+      "name": "모둠사시미",
+      "cuisine": "JAPANESE",
+      "category": "초밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백"
+      ],
+      "sourceTasteLabel": "담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "생선",
+      "typicalPriceMin": 18000,
+      "typicalPriceMax": 30000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "모둠사시미"
+      ]
+    },
+    {
+      "id": "japanese-041",
+      "name": "교자",
+      "cuisine": "JAPANESE",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "고소"
+      ],
+      "sourceTasteLabel": "고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 8000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "교자"
+      ]
+    },
+    {
+      "id": "japanese-042",
+      "name": "가라아게",
+      "cuisine": "JAPANESE",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 6000,
+      "typicalPriceMax": 10000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "가라아게"
+      ]
+    },
+    {
+      "id": "japanese-043",
+      "name": "새우튀김",
+      "cuisine": "JAPANESE",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "고소"
+      ],
+      "sourceTasteLabel": "고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 6000,
+      "typicalPriceMax": 10000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "새우튀김"
+      ]
+    },
+    {
+      "id": "japanese-044",
+      "name": "고로케",
+      "cuisine": "JAPANESE",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "고소",
+        "달콤"
+      ],
+      "sourceTasteLabel": "고소·달콤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 4000,
+      "typicalPriceMax": 7000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "고로케"
+      ]
+    },
+    {
+      "id": "japanese-045",
+      "name": "타코야키",
+      "cuisine": "JAPANESE",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 8000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "타코야키"
+      ]
+    },
+    {
+      "id": "japanese-046",
+      "name": "미니우동",
+      "cuisine": "JAPANESE",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "담백"
+      ],
+      "sourceTasteLabel": "담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 4000,
+      "typicalPriceMax": 7000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "미니우동"
+      ]
+    },
+    {
+      "id": "japanese-047",
+      "name": "미니소바",
+      "cuisine": "JAPANESE",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "담백"
+      ],
+      "sourceTasteLabel": "담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 4000,
+      "typicalPriceMax": 7000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "미니소바"
+      ]
+    },
+    {
+      "id": "japanese-048",
+      "name": "미니규동",
+      "cuisine": "JAPANESE",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 8000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "미니규동"
+      ]
+    },
+    {
+      "id": "western-001",
+      "name": "토마토 파스타",
+      "cuisine": "WESTERN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "토마토",
+        "새콤"
+      ],
+      "sourceTasteLabel": "토마토·새콤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "토마토 파스타"
+      ]
+    },
+    {
+      "id": "western-002",
+      "name": "미트소스 파스타",
+      "cuisine": "WESTERN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "토마토",
+        "진한"
+      ],
+      "sourceTasteLabel": "토마토·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF",
+        "PORK"
+      ],
+      "sourceProteinLabel": "소/돼지",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "미트소스 파스타"
+      ]
+    },
+    {
+      "id": "western-003",
+      "name": "아라비아따",
+      "cuisine": "WESTERN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "토마토",
+        "진한"
+      ],
+      "sourceTasteLabel": "토마토·진한",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "아라비아따"
+      ]
+    },
+    {
+      "id": "western-004",
+      "name": "로제 파스타",
+      "cuisine": "WESTERN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "크리미",
+        "토마토"
+      ],
+      "sourceTasteLabel": "크리미·토마토",
+      "spiceLevels": [
+        "MILD",
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "살짝~매콤",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "로제 파스타"
+      ]
+    },
+    {
+      "id": "western-005",
+      "name": "크림 파스타",
+      "cuisine": "WESTERN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "크리미",
+        "고소"
+      ],
+      "sourceTasteLabel": "크리미·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "크림 파스타"
+      ]
+    },
+    {
+      "id": "western-006",
+      "name": "까르보나라",
+      "cuisine": "WESTERN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "크리미",
+        "진한"
+      ],
+      "sourceTasteLabel": "크리미·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK",
+        "EGG"
+      ],
+      "sourceProteinLabel": "돼지/계란",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "까르보나라"
+      ]
+    },
+    {
+      "id": "western-007",
+      "name": "알리오올리오",
+      "cuisine": "WESTERN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "담백"
+      ],
+      "sourceTasteLabel": "고소·담백",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "알리오올리오"
+      ]
+    },
+    {
+      "id": "western-008",
+      "name": "봉골레",
+      "cuisine": "WESTERN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "짭짤"
+      ],
+      "sourceTasteLabel": "담백·짭짤",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "봉골레"
+      ]
+    },
+    {
+      "id": "western-009",
+      "name": "해산물 파스타",
+      "cuisine": "WESTERN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "토마토",
+        "진한"
+      ],
+      "sourceTasteLabel": "토마토·진한",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "해산물 파스타"
+      ]
+    },
+    {
+      "id": "western-010",
+      "name": "바질 파스타",
+      "cuisine": "WESTERN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "향긋"
+      ],
+      "sourceTasteLabel": "고소·향긋",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "바질 파스타"
+      ]
+    },
+    {
+      "id": "western-011",
+      "name": "라구 파스타",
+      "cuisine": "WESTERN",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "진한",
+        "고소"
+      ],
+      "sourceTasteLabel": "진한·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF",
+        "PORK"
+      ],
+      "sourceProteinLabel": "소/돼지",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "라구 파스타"
+      ]
+    },
+    {
+      "id": "western-012",
+      "name": "크림 리조또",
+      "cuisine": "WESTERN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "크리미",
+        "고소"
+      ],
+      "sourceTasteLabel": "크리미·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "크림 리조또"
+      ]
+    },
+    {
+      "id": "western-013",
+      "name": "토마토 리조또",
+      "cuisine": "WESTERN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "토마토",
+        "새콤"
+      ],
+      "sourceTasteLabel": "토마토·새콤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "토마토 리조또"
+      ]
+    },
+    {
+      "id": "western-014",
+      "name": "해산물 리조또",
+      "cuisine": "WESTERN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "진한"
+      ],
+      "sourceTasteLabel": "담백·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "해산물 리조또"
+      ]
+    },
+    {
+      "id": "western-015",
+      "name": "버섯 리조또",
+      "cuisine": "WESTERN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "버섯 리조또"
+      ]
+    },
+    {
+      "id": "western-016",
+      "name": "치킨 필라프",
+      "cuisine": "WESTERN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "치킨 필라프"
+      ]
+    },
+    {
+      "id": "western-017",
+      "name": "새우 필라프",
+      "cuisine": "WESTERN",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "새우 필라프"
+      ]
+    },
+    {
+      "id": "western-018",
+      "name": "함박스테이크",
+      "cuisine": "WESTERN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "달콤짭짤·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF",
+        "PORK"
+      ],
+      "sourceProteinLabel": "소/돼지",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 17000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "함박스테이크"
+      ]
+    },
+    {
+      "id": "western-019",
+      "name": "비프스테이크",
+      "cuisine": "WESTERN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 18000,
+      "typicalPriceMax": 30000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "비프스테이크"
+      ]
+    },
+    {
+      "id": "western-020",
+      "name": "찹스테이크",
+      "cuisine": "WESTERN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "달콤짭짤·진한",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 15000,
+      "typicalPriceMax": 25000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "찹스테이크"
+      ]
+    },
+    {
+      "id": "western-021",
+      "name": "치킨스테이크",
+      "cuisine": "WESTERN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "담백"
+      ],
+      "sourceTasteLabel": "고소·담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "치킨스테이크"
+      ]
+    },
+    {
+      "id": "western-022",
+      "name": "폭립",
+      "cuisine": "WESTERN",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "달콤짭짤·진한",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 15000,
+      "typicalPriceMax": 25000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "폭립"
+      ]
+    },
+    {
+      "id": "western-023",
+      "name": "햄버거",
+      "cuisine": "WESTERN",
+      "category": "버거",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "햄버거"
+      ]
+    },
+    {
+      "id": "western-024",
+      "name": "치즈버거",
+      "cuisine": "WESTERN",
+      "category": "버거",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "치즈버거"
+      ]
+    },
+    {
+      "id": "western-025",
+      "name": "베이컨버거",
+      "cuisine": "WESTERN",
+      "category": "버거",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "BEEF",
+        "PORK"
+      ],
+      "sourceProteinLabel": "소/돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "베이컨버거"
+      ]
+    },
+    {
+      "id": "western-026",
+      "name": "치킨버거",
+      "cuisine": "WESTERN",
+      "category": "버거",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "치킨버거"
+      ]
+    },
+    {
+      "id": "western-027",
+      "name": "클럽샌드위치",
+      "cuisine": "WESTERN",
+      "category": "버거",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN",
+        "PORK"
+      ],
+      "sourceProteinLabel": "닭/돼지",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "클럽샌드위치"
+      ]
+    },
+    {
+      "id": "western-028",
+      "name": "페퍼로니 피자",
+      "cuisine": "WESTERN",
+      "category": "피자",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 20000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "페퍼로니 피자"
+      ]
+    },
+    {
+      "id": "western-029",
+      "name": "치즈 피자",
+      "cuisine": "WESTERN",
+      "category": "피자",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "진한"
+      ],
+      "sourceTasteLabel": "고소·진한",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "치즈 피자"
+      ]
+    },
+    {
+      "id": "western-030",
+      "name": "마르게리타",
+      "cuisine": "WESTERN",
+      "category": "피자",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "토마토",
+        "고소"
+      ],
+      "sourceTasteLabel": "토마토·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 19000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "마르게리타"
+      ]
+    },
+    {
+      "id": "western-031",
+      "name": "고르곤졸라 피자",
+      "cuisine": "WESTERN",
+      "category": "피자",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "달콤"
+      ],
+      "sourceTasteLabel": "고소·달콤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 20000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "고르곤졸라 피자"
+      ]
+    },
+    {
+      "id": "western-032",
+      "name": "시저샐러드",
+      "cuisine": "WESTERN",
+      "category": "가볍게",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 8000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "시저샐러드"
+      ]
+    },
+    {
+      "id": "western-033",
+      "name": "치킨샐러드",
+      "cuisine": "WESTERN",
+      "category": "가볍게",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "치킨샐러드"
+      ]
+    },
+    {
+      "id": "western-034",
+      "name": "리코타샐러드",
+      "cuisine": "WESTERN",
+      "category": "가볍게",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "DAIRY"
+      ],
+      "sourceProteinLabel": "유제품",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "리코타샐러드"
+      ]
+    },
+    {
+      "id": "western-035",
+      "name": "감자튀김",
+      "cuisine": "WESTERN",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 4000,
+      "typicalPriceMax": 7000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "감자튀김"
+      ]
+    },
+    {
+      "id": "western-036",
+      "name": "웨지감자",
+      "cuisine": "WESTERN",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 8000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "웨지감자"
+      ]
+    },
+    {
+      "id": "western-037",
+      "name": "치킨윙",
+      "cuisine": "WESTERN",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 7000,
+      "typicalPriceMax": 12000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "치킨윙"
+      ]
+    },
+    {
+      "id": "western-038",
+      "name": "치킨텐더",
+      "cuisine": "WESTERN",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 6000,
+      "typicalPriceMax": 10000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "치킨텐더"
+      ]
+    },
+    {
+      "id": "western-039",
+      "name": "수프",
+      "cuisine": "WESTERN",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "크리미",
+        "담백"
+      ],
+      "sourceTasteLabel": "크리미·담백",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 4000,
+      "typicalPriceMax": 7000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "수프"
+      ]
+    },
+    {
+      "id": "western-040",
+      "name": "마늘빵",
+      "cuisine": "WESTERN",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "고소"
+      ],
+      "sourceTasteLabel": "고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 4000,
+      "typicalPriceMax": 7000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "마늘빵"
+      ]
+    },
+    {
+      "id": "western-041",
+      "name": "어니언링",
+      "cuisine": "WESTERN",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "고소",
+        "달콤"
+      ],
+      "sourceTasteLabel": "고소·달콤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "고기 없이",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 8000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "어니언링"
+      ]
+    },
+    {
+      "id": "sea-001",
+      "name": "소고기 쌀국수",
+      "cuisine": "SEA",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "향긋"
+      ],
+      "sourceTasteLabel": "담백·향긋",
+      "spiceLevels": [
+        "NONE",
+        "MILD"
+      ],
+      "sourceSpiceLabel": "안 매움~살짝",
+      "protein": [
+        "BEEF"
+      ],
+      "sourceProteinLabel": "소",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "소고기 쌀국수"
+      ]
+    },
+    {
+      "id": "sea-002",
+      "name": "닭고기 쌀국수",
+      "cuisine": "SEA",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "향긋"
+      ],
+      "sourceTasteLabel": "담백·향긋",
+      "spiceLevels": [
+        "NONE",
+        "MILD"
+      ],
+      "sourceSpiceLabel": "안 매움~살짝",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 9000,
+      "typicalPriceMax": 13000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "닭고기 쌀국수"
+      ]
+    },
+    {
+      "id": "sea-003",
+      "name": "해산물 쌀국수",
+      "cuisine": "SEA",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "시원",
+        "향긋"
+      ],
+      "sourceTasteLabel": "시원·향긋",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "해산물 쌀국수"
+      ]
+    },
+    {
+      "id": "sea-004",
+      "name": "매운 쌀국수",
+      "cuisine": "SEA",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "향긋",
+        "진한"
+      ],
+      "sourceTasteLabel": "향긋·진한",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "BEEF",
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "소/해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "매운 쌀국수"
+      ]
+    },
+    {
+      "id": "sea-005",
+      "name": "극매운 쌀국수",
+      "cuisine": "SEA",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인/극매운",
+      "taste": [
+        "향긋",
+        "강한 매운맛"
+      ],
+      "sourceTasteLabel": "향긋·강한 매운맛",
+      "spiceLevels": [
+        "DEATH"
+      ],
+      "sourceSpiceLabel": "죽음",
+      "protein": [
+        "BEEF",
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "소/해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "매운 쌀국수",
+        "불쌀국수"
+      ]
+    },
+    {
+      "id": "sea-006",
+      "name": "분짜",
+      "cuisine": "SEA",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "새콤",
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "새콤·달콤짭짤",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "분짜"
+      ]
+    },
+    {
+      "id": "sea-007",
+      "name": "팟타이",
+      "cuisine": "SEA",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "새콤"
+      ],
+      "sourceTasteLabel": "달콤짭짤·새콤",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "SEAFOOD",
+        "EGG"
+      ],
+      "sourceProteinLabel": "해산물/계란",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "팟타이"
+      ]
+    },
+    {
+      "id": "sea-008",
+      "name": "볶음쌀국수",
+      "cuisine": "SEA",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "MEAT_ANY",
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "고기/해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "볶음쌀국수"
+      ]
+    },
+    {
+      "id": "sea-009",
+      "name": "미고랭",
+      "cuisine": "SEA",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "진한"
+      ],
+      "sourceTasteLabel": "달콤짭짤·진한",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "MEAT_ANY",
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "고기/해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "미고랭"
+      ]
+    },
+    {
+      "id": "sea-010",
+      "name": "락사",
+      "cuisine": "SEA",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "크리미",
+        "향신료"
+      ],
+      "sourceTasteLabel": "크리미·향신료",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "락사"
+      ]
+    },
+    {
+      "id": "sea-011",
+      "name": "똠얌쌀국수",
+      "cuisine": "SEA",
+      "category": "면",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "새콤",
+        "향신료"
+      ],
+      "sourceTasteLabel": "새콤·향신료",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "똠얌쌀국수"
+      ]
+    },
+    {
+      "id": "sea-012",
+      "name": "나시고렝",
+      "cuisine": "SEA",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "MEAT_ANY",
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "고기/해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "나시고렝"
+      ]
+    },
+    {
+      "id": "sea-013",
+      "name": "카오팟",
+      "cuisine": "SEA",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "MEAT_ANY",
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "고기/해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "카오팟"
+      ]
+    },
+    {
+      "id": "sea-014",
+      "name": "팟카파오",
+      "cuisine": "SEA",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "짭짤",
+        "향신료"
+      ],
+      "sourceTasteLabel": "짭짤·향신료",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "PORK",
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "돼지/닭",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "팟카파오"
+      ]
+    },
+    {
+      "id": "sea-015",
+      "name": "카오만가이",
+      "cuisine": "SEA",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "고소"
+      ],
+      "sourceTasteLabel": "담백·고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 14000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "카오만가이"
+      ]
+    },
+    {
+      "id": "sea-016",
+      "name": "나시르막",
+      "cuisine": "SEA",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "고소",
+        "향신료"
+      ],
+      "sourceTasteLabel": "고소·향신료",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "CHICKEN",
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "닭/해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 16000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "나시르막"
+      ]
+    },
+    {
+      "id": "sea-017",
+      "name": "파인애플볶음밥",
+      "cuisine": "SEA",
+      "category": "밥",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤",
+        "고소"
+      ],
+      "sourceTasteLabel": "달콤·고소",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "SEAFOOD",
+        "EGG"
+      ],
+      "sourceProteinLabel": "해산물/계란",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 15000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "파인애플볶음밥"
+      ]
+    },
+    {
+      "id": "sea-018",
+      "name": "똠얌꿍",
+      "cuisine": "SEA",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "새콤",
+        "향신료"
+      ],
+      "sourceTasteLabel": "새콤·향신료",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "똠얌꿍"
+      ]
+    },
+    {
+      "id": "sea-019",
+      "name": "그린커리",
+      "cuisine": "SEA",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "크리미",
+        "향신료"
+      ],
+      "sourceTasteLabel": "크리미·향신료",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "CHICKEN",
+        "VEG"
+      ],
+      "sourceProteinLabel": "닭/채소",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 17000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "그린커리"
+      ]
+    },
+    {
+      "id": "sea-020",
+      "name": "레드커리",
+      "cuisine": "SEA",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "크리미",
+        "향신료"
+      ],
+      "sourceTasteLabel": "크리미·향신료",
+      "spiceLevels": [
+        "VERY_SPICY"
+      ],
+      "sourceSpiceLabel": "얼큰",
+      "protein": [
+        "CHICKEN",
+        "BEEF"
+      ],
+      "sourceProteinLabel": "닭/소",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 17000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "레드커리"
+      ]
+    },
+    {
+      "id": "sea-021",
+      "name": "마사만커리",
+      "cuisine": "SEA",
+      "category": "국물",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤",
+        "고소",
+        "향신료"
+      ],
+      "sourceTasteLabel": "달콤·고소·향신료",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "BEEF",
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "소/닭",
+      "typicalPriceMin": 12000,
+      "typicalPriceMax": 18000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "마사만커리"
+      ]
+    },
+    {
+      "id": "sea-022",
+      "name": "베트남식 돼지고기구이",
+      "cuisine": "SEA",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "향긋"
+      ],
+      "sourceTasteLabel": "달콤짭짤·향긋",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 17000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "베트남식 돼지고기구이"
+      ]
+    },
+    {
+      "id": "sea-023",
+      "name": "태국식 닭고기구이",
+      "cuisine": "SEA",
+      "category": "고기",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "달콤짭짤",
+        "향긋"
+      ],
+      "sourceTasteLabel": "달콤짭짤·향긋",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 11000,
+      "typicalPriceMax": 17000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "태국식 닭고기구이"
+      ]
+    },
+    {
+      "id": "sea-024",
+      "name": "반미",
+      "cuisine": "SEA",
+      "category": "가볍게",
+      "roles": [
+        "MAIN"
+      ],
+      "sourceRoleLabel": "메인",
+      "taste": [
+        "담백",
+        "새콤"
+      ],
+      "sourceTasteLabel": "담백·새콤",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "PORK",
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "돼지/닭",
+      "typicalPriceMin": 7000,
+      "typicalPriceMax": 11000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "반미"
+      ]
+    },
+    {
+      "id": "sea-025",
+      "name": "월남쌈",
+      "cuisine": "SEA",
+      "category": "가볍게",
+      "roles": [
+        "MAIN",
+        "SIDE"
+      ],
+      "sourceRoleLabel": "메인/사이드",
+      "taste": [
+        "담백",
+        "상큼"
+      ],
+      "sourceTasteLabel": "담백·상큼",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "MEAT_ANY",
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "고기/해산물",
+      "typicalPriceMin": 10000,
+      "typicalPriceMax": 17000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "월남쌈"
+      ]
+    },
+    {
+      "id": "sea-026",
+      "name": "짜조",
+      "cuisine": "SEA",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "고소",
+        "짭짤"
+      ],
+      "sourceTasteLabel": "고소·짭짤",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 9000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "짜조"
+      ]
+    },
+    {
+      "id": "sea-027",
+      "name": "춘권",
+      "cuisine": "SEA",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "고소"
+      ],
+      "sourceTasteLabel": "고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "VEG"
+      ],
+      "sourceProteinLabel": "채소",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 8000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "춘권"
+      ]
+    },
+    {
+      "id": "sea-028",
+      "name": "닭꼬치",
+      "cuisine": "SEA",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "CHICKEN"
+      ],
+      "sourceProteinLabel": "닭",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 9000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "닭꼬치"
+      ]
+    },
+    {
+      "id": "sea-029",
+      "name": "돼지고기 꼬치",
+      "cuisine": "SEA",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "달콤짭짤"
+      ],
+      "sourceTasteLabel": "달콤짭짤",
+      "spiceLevels": [
+        "MILD"
+      ],
+      "sourceSpiceLabel": "살짝",
+      "protein": [
+        "PORK"
+      ],
+      "sourceProteinLabel": "돼지",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 9000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "돼지고기 꼬치"
+      ]
+    },
+    {
+      "id": "sea-030",
+      "name": "새우튀김",
+      "cuisine": "SEA",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "고소"
+      ],
+      "sourceTasteLabel": "고소",
+      "spiceLevels": [
+        "NONE"
+      ],
+      "sourceSpiceLabel": "안 매움",
+      "protein": [
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "해산물",
+      "typicalPriceMin": 6000,
+      "typicalPriceMax": 10000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "새우튀김"
+      ]
+    },
+    {
+      "id": "sea-031",
+      "name": "미니 나시고렝",
+      "cuisine": "SEA",
+      "category": "사이드",
+      "roles": [
+        "SIDE"
+      ],
+      "sourceRoleLabel": "사이드",
+      "taste": [
+        "짭짤",
+        "고소"
+      ],
+      "sourceTasteLabel": "짭짤·고소",
+      "spiceLevels": [
+        "SPICY"
+      ],
+      "sourceSpiceLabel": "매콤",
+      "protein": [
+        "MEAT_ANY",
+        "SEAFOOD"
+      ],
+      "sourceProteinLabel": "고기/해산물",
+      "typicalPriceMin": 5000,
+      "typicalPriceMax": 8000,
+      "satiety": null,
+      "searchMode": "GENERIC",
+      "searchKeywords": [
+        "미니 나시고렝"
+      ]
+    }
+  ],
+  "pairings": [
+    {
+      "id": "korean-pairing-01",
+      "cuisine": "KOREAN",
+      "mainRef": "김치볶음밥",
+      "sideRef": "계란후라이",
+      "mainIds": [
+        "korean-001"
+      ],
+      "sideIds": [],
+      "score": 100
+    },
+    {
+      "id": "korean-pairing-02",
+      "cuisine": "KOREAN",
+      "mainRef": "김치찌개",
+      "sideRef": "계란말이",
+      "mainIds": [
+        "korean-034"
+      ],
+      "sideIds": [],
+      "score": 100
+    },
+    {
+      "id": "korean-pairing-03",
+      "cuisine": "KOREAN",
+      "mainRef": "제육볶음",
+      "sideRef": "된장찌개",
+      "mainIds": [
+        "korean-058"
+      ],
+      "sideIds": [
+        "korean-037"
+      ],
+      "score": 98
+    },
+    {
+      "id": "korean-pairing-04",
+      "cuisine": "KOREAN",
+      "mainRef": "돼지국밥",
+      "sideRef": "군만두",
+      "mainIds": [
+        "korean-045"
+      ],
+      "sideIds": [
+        "korean-088"
+      ],
+      "score": 88
+    },
+    {
+      "id": "korean-pairing-05",
+      "cuisine": "KOREAN",
+      "mainRef": "냉면",
+      "sideRef": "불고기",
+      "mainIds": [],
+      "sideIds": [],
+      "score": 96
+    },
+    {
+      "id": "korean-pairing-06",
+      "cuisine": "KOREAN",
+      "mainRef": "비빔냉면",
+      "sideRef": "돼지불백",
+      "mainIds": [
+        "korean-026"
+      ],
+      "sideIds": [
+        "korean-059"
+      ],
+      "score": 95
+    },
+    {
+      "id": "korean-pairing-07",
+      "cuisine": "KOREAN",
+      "mainRef": "칼국수",
+      "sideRef": "해물파전",
+      "mainIds": [
+        "korean-021"
+      ],
+      "sideIds": [],
+      "score": 98
+    },
+    {
+      "id": "korean-pairing-08",
+      "cuisine": "KOREAN",
+      "mainRef": "김밥",
+      "sideRef": "분식집 떡볶이",
+      "mainIds": [
+        "korean-081"
+      ],
+      "sideIds": [
+        "korean-075"
+      ],
+      "score": 100
+    },
+    {
+      "id": "korean-pairing-09",
+      "cuisine": "KOREAN",
+      "mainRef": "분식집 떡볶이",
+      "sideRef": "순대",
+      "mainIds": [
+        "korean-075"
+      ],
+      "sideIds": [
+        "korean-085"
+      ],
+      "score": 100
+    },
+    {
+      "id": "korean-pairing-10",
+      "cuisine": "KOREAN",
+      "mainRef": "라볶이",
+      "sideRef": "김밥",
+      "mainIds": [
+        "korean-080"
+      ],
+      "sideIds": [
+        "korean-081"
+      ],
+      "score": 95
+    },
+    {
+      "id": "korean-pairing-11",
+      "cuisine": "KOREAN",
+      "mainRef": "순두부찌개",
+      "sideRef": "계란말이",
+      "mainIds": [
+        "korean-039"
+      ],
+      "sideIds": [],
+      "score": 90
+    },
+    {
+      "id": "korean-pairing-12",
+      "cuisine": "KOREAN",
+      "mainRef": "부대찌개",
+      "sideRef": "계란후라이",
+      "mainIds": [
+        "korean-041"
+      ],
+      "sideIds": [],
+      "score": 86
+    },
+    {
+      "id": "korean-pairing-13",
+      "cuisine": "KOREAN",
+      "mainRef": "뼈해장국",
+      "sideRef": "공깃밥",
+      "mainIds": [
+        "korean-056"
+      ],
+      "sideIds": [],
+      "score": 94
+    },
+    {
+      "id": "korean-pairing-14",
+      "cuisine": "KOREAN",
+      "mainRef": "매운 떡볶이",
+      "sideRef": "순대",
+      "mainIds": [
+        "korean-076"
+      ],
+      "sideIds": [
+        "korean-085"
+      ],
+      "score": 95
+    },
+    {
+      "id": "korean-pairing-15",
+      "cuisine": "KOREAN",
+      "mainRef": "엽떡 계열 극매운 떡볶이",
+      "sideRef": "주먹밥/김밥",
+      "mainIds": [
+        "korean-077"
+      ],
+      "sideIds": [
+        "korean-081"
+      ],
+      "score": 98
+    },
+    {
+      "id": "korean-pairing-16",
+      "cuisine": "KOREAN",
+      "mainRef": "송주불냉면 계열",
+      "sideRef": "불고기/만두",
+      "mainIds": [
+        "korean-033"
+      ],
+      "sideIds": [],
+      "score": 92
+    },
+    {
+      "id": "korean-pairing-17",
+      "cuisine": "KOREAN",
+      "mainRef": "경양식 돈가스",
+      "sideRef": "수프/샐러드",
+      "mainIds": [
+        "korean-070"
+      ],
+      "sideIds": [
+        "western-039"
+      ],
+      "score": 95
+    },
+    {
+      "id": "korean-pairing-18",
+      "cuisine": "KOREAN",
+      "mainRef": "디진다 돈가스 계열",
+      "sideRef": "주먹밥/음료",
+      "mainIds": [
+        "korean-074"
+      ],
+      "sideIds": [],
+      "score": 90
+    },
+    {
+      "id": "korean-pairing-19",
+      "cuisine": "KOREAN",
+      "mainRef": "닭발",
+      "sideRef": "주먹밥",
+      "mainIds": [
+        "korean-067"
+      ],
+      "sideIds": [],
+      "score": 98
+    },
+    {
+      "id": "korean-pairing-20",
+      "cuisine": "KOREAN",
+      "mainRef": "주꾸미볶음",
+      "sideRef": "계란찜/주먹밥",
+      "mainIds": [
+        "korean-068"
+      ],
+      "sideIds": [],
+      "score": 96
+    },
+    {
+      "id": "chinese-pairing-01",
+      "cuisine": "CHINESE",
+      "mainRef": "짜장면",
+      "sideRef": "탕수육",
+      "mainIds": [
+        "chinese-001"
+      ],
+      "sideIds": [
+        "chinese-026"
+      ],
+      "score": 100
+    },
+    {
+      "id": "chinese-pairing-02",
+      "cuisine": "CHINESE",
+      "mainRef": "간짜장",
+      "sideRef": "탕수육",
+      "mainIds": [
+        "chinese-002"
+      ],
+      "sideIds": [
+        "chinese-026"
+      ],
+      "score": 98
+    },
+    {
+      "id": "chinese-pairing-03",
+      "cuisine": "CHINESE",
+      "mainRef": "짜장면",
+      "sideRef": "군만두",
+      "mainIds": [
+        "chinese-001"
+      ],
+      "sideIds": [
+        "chinese-036"
+      ],
+      "score": 92
+    },
+    {
+      "id": "chinese-pairing-04",
+      "cuisine": "CHINESE",
+      "mainRef": "짬뽕",
+      "sideRef": "탕수육",
+      "mainIds": [
+        "chinese-006"
+      ],
+      "sideIds": [
+        "chinese-026"
+      ],
+      "score": 96
+    },
+    {
+      "id": "chinese-pairing-05",
+      "cuisine": "CHINESE",
+      "mainRef": "짬뽕",
+      "sideRef": "군만두",
+      "mainIds": [
+        "chinese-006"
+      ],
+      "sideIds": [
+        "chinese-036"
+      ],
+      "score": 90
+    },
+    {
+      "id": "chinese-pairing-06",
+      "cuisine": "CHINESE",
+      "mainRef": "볶음밥",
+      "sideRef": "탕수육",
+      "mainIds": [
+        "chinese-016"
+      ],
+      "sideIds": [
+        "chinese-026"
+      ],
+      "score": 96
+    },
+    {
+      "id": "chinese-pairing-07",
+      "cuisine": "CHINESE",
+      "mainRef": "우육면",
+      "sideRef": "군만두",
+      "mainIds": [
+        "chinese-012"
+      ],
+      "sideIds": [
+        "chinese-036"
+      ],
+      "score": 86
+    },
+    {
+      "id": "chinese-pairing-08",
+      "cuisine": "CHINESE",
+      "mainRef": "탄탄면",
+      "sideRef": "군만두",
+      "mainIds": [
+        "chinese-013"
+      ],
+      "sideIds": [
+        "chinese-036"
+      ],
+      "score": 88
+    },
+    {
+      "id": "chinese-pairing-09",
+      "cuisine": "CHINESE",
+      "mainRef": "마라탕",
+      "sideRef": "볶음밥",
+      "mainIds": [
+        "chinese-024"
+      ],
+      "sideIds": [
+        "chinese-016"
+      ],
+      "score": 90
+    },
+    {
+      "id": "chinese-pairing-10",
+      "cuisine": "CHINESE",
+      "mainRef": "마라탕",
+      "sideRef": "꿔바로우",
+      "mainIds": [
+        "chinese-024"
+      ],
+      "sideIds": [
+        "chinese-027"
+      ],
+      "score": 94
+    },
+    {
+      "id": "chinese-pairing-11",
+      "cuisine": "CHINESE",
+      "mainRef": "고추잡채",
+      "sideRef": "꽃빵",
+      "mainIds": [
+        "chinese-034"
+      ],
+      "sideIds": [],
+      "score": 100
+    },
+    {
+      "id": "chinese-pairing-12",
+      "cuisine": "CHINESE",
+      "mainRef": "유린기",
+      "sideRef": "볶음밥",
+      "mainIds": [
+        "chinese-029"
+      ],
+      "sideIds": [
+        "chinese-016"
+      ],
+      "score": 90
+    },
+    {
+      "id": "chinese-pairing-13",
+      "cuisine": "CHINESE",
+      "mainRef": "크림새우",
+      "sideRef": "볶음밥",
+      "mainIds": [
+        "chinese-032"
+      ],
+      "sideIds": [
+        "chinese-016"
+      ],
+      "score": 88
+    },
+    {
+      "id": "chinese-pairing-14",
+      "cuisine": "CHINESE",
+      "mainRef": "불짬뽕",
+      "sideRef": "탕수육",
+      "mainIds": [
+        "chinese-011"
+      ],
+      "sideIds": [
+        "chinese-026"
+      ],
+      "score": 90
+    },
+    {
+      "id": "chinese-pairing-15",
+      "cuisine": "CHINESE",
+      "mainRef": "마라면",
+      "sideRef": "꿔바로우",
+      "mainIds": [
+        "chinese-014"
+      ],
+      "sideIds": [
+        "chinese-027"
+      ],
+      "score": 88
+    },
+    {
+      "id": "japanese-pairing-01",
+      "cuisine": "JAPANESE",
+      "mainRef": "돈코츠 라멘",
+      "sideRef": "교자",
+      "mainIds": [
+        "japanese-013"
+      ],
+      "sideIds": [
+        "japanese-041"
+      ],
+      "score": 100
+    },
+    {
+      "id": "japanese-pairing-02",
+      "cuisine": "JAPANESE",
+      "mainRef": "미소 라멘",
+      "sideRef": "교자",
+      "mainIds": [
+        "japanese-014"
+      ],
+      "sideIds": [
+        "japanese-041"
+      ],
+      "score": 98
+    },
+    {
+      "id": "japanese-pairing-03",
+      "cuisine": "JAPANESE",
+      "mainRef": "등심 돈카츠",
+      "sideRef": "미니우동",
+      "mainIds": [
+        "japanese-026"
+      ],
+      "sideIds": [
+        "japanese-046"
+      ],
+      "score": 100
+    },
+    {
+      "id": "japanese-pairing-04",
+      "cuisine": "JAPANESE",
+      "mainRef": "안심 돈카츠",
+      "sideRef": "미니소바",
+      "mainIds": [
+        "japanese-027"
+      ],
+      "sideIds": [
+        "japanese-047"
+      ],
+      "score": 96
+    },
+    {
+      "id": "japanese-pairing-05",
+      "cuisine": "JAPANESE",
+      "mainRef": "치즈 돈카츠",
+      "sideRef": "샐러드",
+      "mainIds": [
+        "japanese-028"
+      ],
+      "sideIds": [],
+      "score": 94
+    },
+    {
+      "id": "japanese-pairing-06",
+      "cuisine": "JAPANESE",
+      "mainRef": "규동",
+      "sideRef": "미니우동",
+      "mainIds": [
+        "japanese-001"
+      ],
+      "sideIds": [
+        "japanese-046"
+      ],
+      "score": 96
+    },
+    {
+      "id": "japanese-pairing-07",
+      "cuisine": "JAPANESE",
+      "mainRef": "일본식 카레",
+      "sideRef": "고로케",
+      "mainIds": [
+        "japanese-009"
+      ],
+      "sideIds": [
+        "japanese-044"
+      ],
+      "score": 98
+    },
+    {
+      "id": "japanese-pairing-08",
+      "cuisine": "JAPANESE",
+      "mainRef": "돈카츠 카레",
+      "sideRef": "샐러드",
+      "mainIds": [
+        "japanese-010"
+      ],
+      "sideIds": [],
+      "score": 95
+    },
+    {
+      "id": "japanese-pairing-09",
+      "cuisine": "JAPANESE",
+      "mainRef": "우동",
+      "sideRef": "새우튀김",
+      "mainIds": [
+        "japanese-020"
+      ],
+      "sideIds": [
+        "japanese-043"
+      ],
+      "score": 100
+    },
+    {
+      "id": "japanese-pairing-10",
+      "cuisine": "JAPANESE",
+      "mainRef": "냉소바",
+      "sideRef": "새우튀김",
+      "mainIds": [
+        "japanese-023"
+      ],
+      "sideIds": [
+        "japanese-043"
+      ],
+      "score": 98
+    },
+    {
+      "id": "japanese-pairing-11",
+      "cuisine": "JAPANESE",
+      "mainRef": "모둠초밥",
+      "sideRef": "미니우동",
+      "mainIds": [
+        "japanese-035"
+      ],
+      "sideIds": [
+        "japanese-046"
+      ],
+      "score": 96
+    },
+    {
+      "id": "japanese-pairing-12",
+      "cuisine": "JAPANESE",
+      "mainRef": "가츠동",
+      "sideRef": "샐러드",
+      "mainIds": [
+        "japanese-002"
+      ],
+      "sideIds": [],
+      "score": 90
+    },
+    {
+      "id": "japanese-pairing-13",
+      "cuisine": "JAPANESE",
+      "mainRef": "야키소바",
+      "sideRef": "가라아게",
+      "mainIds": [
+        "japanese-025"
+      ],
+      "sideIds": [
+        "japanese-042"
+      ],
+      "score": 92
+    },
+    {
+      "id": "japanese-pairing-14",
+      "cuisine": "JAPANESE",
+      "mainRef": "극매운 라멘",
+      "sideRef": "교자",
+      "mainIds": [
+        "japanese-018"
+      ],
+      "sideIds": [
+        "japanese-041"
+      ],
+      "score": 88
+    },
+    {
+      "id": "western-pairing-01",
+      "cuisine": "WESTERN",
+      "mainRef": "햄버거",
+      "sideRef": "감자튀김",
+      "mainIds": [
+        "western-023"
+      ],
+      "sideIds": [
+        "western-035"
+      ],
+      "score": 100
+    },
+    {
+      "id": "western-pairing-02",
+      "cuisine": "WESTERN",
+      "mainRef": "치즈버거",
+      "sideRef": "감자튀김",
+      "mainIds": [
+        "western-024"
+      ],
+      "sideIds": [
+        "western-035"
+      ],
+      "score": 100
+    },
+    {
+      "id": "western-pairing-03",
+      "cuisine": "WESTERN",
+      "mainRef": "치킨버거",
+      "sideRef": "웨지감자",
+      "mainIds": [
+        "western-026"
+      ],
+      "sideIds": [
+        "western-036"
+      ],
+      "score": 96
+    },
+    {
+      "id": "western-pairing-04",
+      "cuisine": "WESTERN",
+      "mainRef": "토마토 파스타",
+      "sideRef": "샐러드",
+      "mainIds": [
+        "western-001"
+      ],
+      "sideIds": [],
+      "score": 94
+    },
+    {
+      "id": "western-pairing-05",
+      "cuisine": "WESTERN",
+      "mainRef": "크림 파스타",
+      "sideRef": "마늘빵",
+      "mainIds": [
+        "western-005"
+      ],
+      "sideIds": [
+        "western-040"
+      ],
+      "score": 100
+    },
+    {
+      "id": "western-pairing-06",
+      "cuisine": "WESTERN",
+      "mainRef": "로제 파스타",
+      "sideRef": "샐러드",
+      "mainIds": [
+        "western-004"
+      ],
+      "sideIds": [],
+      "score": 94
+    },
+    {
+      "id": "western-pairing-07",
+      "cuisine": "WESTERN",
+      "mainRef": "비프스테이크",
+      "sideRef": "웨지감자",
+      "mainIds": [
+        "western-019"
+      ],
+      "sideIds": [
+        "western-036"
+      ],
+      "score": 98
+    },
+    {
+      "id": "western-pairing-08",
+      "cuisine": "WESTERN",
+      "mainRef": "함박스테이크",
+      "sideRef": "수프",
+      "mainIds": [
+        "western-018"
+      ],
+      "sideIds": [
+        "western-039"
+      ],
+      "score": 96
+    },
+    {
+      "id": "western-pairing-09",
+      "cuisine": "WESTERN",
+      "mainRef": "리조또",
+      "sideRef": "샐러드",
+      "mainIds": [],
+      "sideIds": [],
+      "score": 92
+    },
+    {
+      "id": "western-pairing-10",
+      "cuisine": "WESTERN",
+      "mainRef": "클럽샌드위치",
+      "sideRef": "수프",
+      "mainIds": [
+        "western-027"
+      ],
+      "sideIds": [
+        "western-039"
+      ],
+      "score": 96
+    },
+    {
+      "id": "western-pairing-11",
+      "cuisine": "WESTERN",
+      "mainRef": "피자",
+      "sideRef": "치킨윙",
+      "mainIds": [],
+      "sideIds": [
+        "western-037"
+      ],
+      "score": 90
+    },
+    {
+      "id": "sea-pairing-01",
+      "cuisine": "SEA",
+      "mainRef": "소고기 쌀국수",
+      "sideRef": "짜조",
+      "mainIds": [
+        "sea-001"
+      ],
+      "sideIds": [
+        "sea-026"
+      ],
+      "score": 100
+    },
+    {
+      "id": "sea-pairing-02",
+      "cuisine": "SEA",
+      "mainRef": "닭고기 쌀국수",
+      "sideRef": "춘권",
+      "mainIds": [
+        "sea-002"
+      ],
+      "sideIds": [
+        "sea-027"
+      ],
+      "score": 96
+    },
+    {
+      "id": "sea-pairing-03",
+      "cuisine": "SEA",
+      "mainRef": "팟타이",
+      "sideRef": "춘권",
+      "mainIds": [
+        "sea-007"
+      ],
+      "sideIds": [
+        "sea-027"
+      ],
+      "score": 98
+    },
+    {
+      "id": "sea-pairing-04",
+      "cuisine": "SEA",
+      "mainRef": "분짜",
+      "sideRef": "짜조",
+      "mainIds": [
+        "sea-006"
+      ],
+      "sideIds": [
+        "sea-026"
+      ],
+      "score": 100
+    },
+    {
+      "id": "sea-pairing-05",
+      "cuisine": "SEA",
+      "mainRef": "나시고렝",
+      "sideRef": "닭꼬치",
+      "mainIds": [
+        "sea-012"
+      ],
+      "sideIds": [
+        "sea-028"
+      ],
+      "score": 98
+    },
+    {
+      "id": "sea-pairing-06",
+      "cuisine": "SEA",
+      "mainRef": "팟카파오",
+      "sideRef": "춘권",
+      "mainIds": [
+        "sea-014"
+      ],
+      "sideIds": [
+        "sea-027"
+      ],
+      "score": 90
+    },
+    {
+      "id": "sea-pairing-07",
+      "cuisine": "SEA",
+      "mainRef": "똠얌쌀국수",
+      "sideRef": "미니 나시고렝",
+      "mainIds": [
+        "sea-011"
+      ],
+      "sideIds": [
+        "sea-031"
+      ],
+      "score": 92
+    },
+    {
+      "id": "sea-pairing-08",
+      "cuisine": "SEA",
+      "mainRef": "반미",
+      "sideRef": "짜조",
+      "mainIds": [
+        "sea-024"
+      ],
+      "sideIds": [
+        "sea-026"
+      ],
+      "score": 95
+    },
+    {
+      "id": "sea-pairing-09",
+      "cuisine": "SEA",
+      "mainRef": "월남쌈",
+      "sideRef": "닭꼬치",
+      "mainIds": [
+        "sea-025"
+      ],
+      "sideIds": [
+        "sea-028"
+      ],
+      "score": 92
+    },
+    {
+      "id": "sea-pairing-10",
+      "cuisine": "SEA",
+      "mainRef": "그린커리",
+      "sideRef": "새우튀김",
+      "mainIds": [
+        "sea-019"
+      ],
+      "sideIds": [
+        "sea-030"
+      ],
+      "score": 90
+    }
+  ],
+  "specialtyPool": [
+    {
+      "name": "엽떡 계열 극매운 떡볶이",
+      "cuisineLabel": "한식/분식",
+      "searchKeywords": [
+        "엽떡",
+        "동대문엽기떡볶이",
+        "극매운 떡볶이"
+      ],
+      "searchMode": "SPECIALTY",
+      "note": "죽음 선택 시만 후보",
+      "foodIds": [
+        "korean-077"
+      ]
+    },
+    {
+      "name": "디진다 돈가스 계열",
+      "cuisineLabel": "한식/경양식",
+      "searchKeywords": [
+        "디진다 돈까스",
+        "매운 돈까스",
+        "극매운 돈까스"
+      ],
+      "searchMode": "SPECIALTY",
+      "note": "죽음 선택 시만 후보",
+      "foodIds": [
+        "korean-074"
+      ]
+    },
+    {
+      "name": "송주불냉면 계열",
+      "cuisineLabel": "한식/면",
+      "searchKeywords": [
+        "송주불냉면",
+        "불냉면",
+        "매운 냉면"
+      ],
+      "searchMode": "SPECIALTY",
+      "note": "죽음 선택 시만 후보",
+      "foodIds": [
+        "korean-033"
+      ]
+    },
+    {
+      "name": "불짬뽕",
+      "cuisineLabel": "중식/면",
+      "searchKeywords": [
+        "불짬뽕",
+        "매운 짬뽕",
+        "극매운 짬뽕"
+      ],
+      "searchMode": "GENERIC",
+      "note": "전문점 우선 검색",
+      "foodIds": [
+        "chinese-011"
+      ]
+    },
+    {
+      "name": "마라탕 최고 맵기",
+      "cuisineLabel": "중식/국물",
+      "searchKeywords": [
+        "마라탕",
+        "매운 마라탕",
+        "마라탕 매운맛"
+      ],
+      "searchMode": "GENERIC",
+      "note": "맵기 선택 가능한 매장 우선",
+      "foodIds": [
+        "chinese-024"
+      ]
+    },
+    {
+      "name": "극매운 라멘",
+      "cuisineLabel": "일식/면",
+      "searchKeywords": [
+        "매운 라멘",
+        "극매운 라멘",
+        "불라멘"
+      ],
+      "searchMode": "GENERIC",
+      "note": "극매운 메뉴 키워드",
+      "foodIds": [
+        "japanese-018"
+      ]
+    },
+    {
+      "name": "극매운 닭발",
+      "cuisineLabel": "한식/고기",
+      "searchKeywords": [
+        "매운 닭발",
+        "불닭발",
+        "무뼈닭발"
+      ],
+      "searchMode": "GENERIC",
+      "note": "죽음 선택 시 가점",
+      "foodIds": [
+        "korean-067"
+      ]
+    },
+    {
+      "name": "불족발",
+      "cuisineLabel": "한식/고기",
+      "searchKeywords": [
+        "불족발",
+        "매운 족발"
+      ],
+      "searchMode": "GENERIC",
+      "note": "죽음 선택 시 가점",
+      "foodIds": [
+        "korean-066"
+      ]
+    },
+    {
+      "name": "극매운 주꾸미볶음",
+      "cuisineLabel": "한식/해산물",
+      "searchKeywords": [
+        "매운 쭈꾸미",
+        "불쭈꾸미",
+        "주꾸미볶음"
+      ],
+      "searchMode": "GENERIC",
+      "note": "죽음 선택 시 가점",
+      "foodIds": [
+        "korean-068"
+      ]
+    },
+    {
+      "name": "매운갈비찜",
+      "cuisineLabel": "한식/고기",
+      "searchKeywords": [
+        "매운갈비찜",
+        "극매운 갈비찜"
+      ],
+      "searchMode": "GENERIC",
+      "note": "죽음 선택 시 가점",
+      "foodIds": [
+        "korean-069"
+      ]
+    },
+    {
+      "name": "극매운 쌀국수",
+      "cuisineLabel": "동남아/면",
+      "searchKeywords": [
+        "매운 쌀국수",
+        "불쌀국수"
+      ],
+      "searchMode": "GENERIC",
+      "note": "죽음 선택 시 가점",
+      "foodIds": [
+        "sea-005"
+      ]
+    }
+  ],
+  "unresolvedPairingLabels": [
+    "계란말이",
+    "계란찜",
+    "계란후라이",
+    "공깃밥",
+    "꽃빵",
+    "냉면",
+    "리조또",
+    "만두",
+    "불고기",
+    "샐러드",
+    "음료",
+    "주먹밥",
+    "피자",
+    "해물파전"
+  ]
+}
